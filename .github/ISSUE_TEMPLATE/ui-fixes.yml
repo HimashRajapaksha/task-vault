@@ -1,5 +1,5 @@
-name: 🎨 UI Fix
-description: Task for UI Fixes  for Top Ads projects
+name: "📱 Responsive UI Fix"
+description: "Report mobile, tablet, and desktop UI issues for Crunch Time projects"
 title: "[UI FIX] [FIX_NAME]"
 labels: UI fix
 body:
