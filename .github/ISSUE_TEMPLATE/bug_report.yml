@@ -1,91 +1,125 @@
 
-name: 🎨 UI Fix
-description: Report UI issues or request responsive design improvements for CrunchTime projects
-title: "[UI FIX] "
+name: "🐞 Bug Report"
+description: "Report bugs, errors, or unexpected behavior in Top Ads projects"
+title: "[Bug] "
 labels:
-  - "UI fix"
+  - bug
 body:
   - type: dropdown
     id: repository
     attributes:
       label: "Select the repository"
-      description: "Choose the repository where the UI issue occurred."
+      description: "Choose the repository where the bug occurred."
       options:
-        - CrunchTime-client
-        - CrunchTime-backend
-        - CrunchTime-dashboard
-    validations:
-      required: true
-
-  - type: input
-    id: fixName
-    attributes:
-      label: "Fix Name"
-      description: "What is the name of the UI fix?"
-      placeholder: "e.g., Mobile navigation overflow"
-    validations:
-      required: true
-
-  - type: textarea
-    id: fixDescription
-    attributes:
-      label: "Fix Description"
-      description: "Describe the UI issue or required improvement."
+        - Client
+        - Backend
+        - Dashboard
     validations:
       required: true
 
   - type: dropdown
-    id: deviceType
+    id: severity
     attributes:
-      label: "Affected Device"
-      description: "Select the affected device or screen type."
-      multiple: true
+      label: "Bug Severity"
+      description: "Select how seriously the bug affects the system."
       options:
-        - Mobile
-        - Tablet
-        - Desktop
-        - All Devices
+        - Critical - System unavailable or major functionality broken
+        - High - Important functionality affected
+        - Medium - Functionality partially affected
+        - Low - Minor issue with limited impact
     validations:
       required: true
 
-  - type: input
-    id: screenSize
+  - type: textarea
+    id: description
     attributes:
-      label: "Screen Resolution"
-      description: "Provide the affected screen resolution, if known."
-      placeholder: "e.g., 390x844, 1920x1080"
+      label: "Bug Description"
+      description: "Provide a clear description of the issue and its impact."
+      placeholder: "What is happening, and which functionality is affected?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to Reproduce"
+      description: "List the steps required to reproduce the bug."
+      placeholder: |
+        1. Navigate to...
+        2. Click on...
+        3. Enter...
+        4. Observe the issue.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected Behavior"
+      description: "Describe what should happen."
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual Behavior"
+      description: "Describe what actually happens."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: "Environment"
+      description: "Where did the bug occur?"
+      options:
+        - Development
+        - Staging
+        - Production
+        - Local
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: "Affected Device"
+      description: "Select the affected device type, if applicable."
+      options:
+        - Desktop
+        - Mobile
+        - Tablet
+        - All Devices
+        - Not Applicable
 
   - type: input
     id: browser
     attributes:
-      label: "Browser"
-      description: "Specify the browser and version."
-      placeholder: "e.g., Chrome, Safari, Firefox"
+      label: "Browser and Version"
+      description: "Provide the browser and version, if applicable."
+      placeholder: "e.g., Chrome 131, Safari 18"
 
-  - type: textarea
-    id: stepsToReproduce
+  - type: input
+    id: apiEndpoint
     attributes:
-      label: "Steps to Reproduce"
-      description: "Provide the steps to reproduce the UI issue."
-    validations:
-      required: true
+      label: "API Endpoint"
+      description: "For backend or API-related bugs, provide the endpoint and HTTP method."
+      placeholder: "e.g., GET /api/campaigns"
 
   - type: textarea
-    id: expectedOutcome
+    id: errorDetails
     attributes:
-      label: "Expected Outcome"
-      description: "Describe the expected UI behavior on mobile and desktop."
-    validations:
-      required: true
+      label: "Error Details"
+      description: "Include relevant error messages, HTTP status codes, or logs."
+      placeholder: |
+        HTTP Status:
+        Error Message:
+        Relevant Logs:
 
   - type: textarea
-    id: actualOutcome
-    attributes:
-      label: "Actual Outcome"
-      description: "Describe what currently happens."
-
-  - type: textarea
-    id: additionalContext
+    id: additional
     attributes:
       label: "Additional Context"
-      description: "Add screenshots, recordings, or relevant links."
+      description: "Add screenshots, screen recordings, request/response examples, or relevant links."
