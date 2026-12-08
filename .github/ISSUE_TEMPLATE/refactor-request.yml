@@ -9,9 +9,9 @@ body:
       label: "Select the repository"
       description: "Choose the repository where the refactor is needed."
       options:
-        - topads-client
-        - topads-backend
-        - topads-dashboard
+        - CrunchTime-client
+        - CrunchTime-backend
+        - CrunchTime-dashboard
     validations:
       required: true
   - type: textarea

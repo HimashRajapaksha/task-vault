@@ -1,7 +1,9 @@
+
 name: 🚀 Task
-description: Create a task or suggest a new feature  for Top Ads projects
+description: Create a feature, backend, performance, or technical task for Top Ads projects
 title: "[Task] "
-labels: enhancement
+labels:
+  - enhancement
 body:
   - type: dropdown
     id: repository
@@ -9,25 +11,73 @@ body:
       label: "Select the repository"
       description: "Choose the repository related to this task."
       options:
-        - topads-client
-        - topads-backend
-        - topads-dashboard
+        - CrunchTime-client
+        - CrunchTime-backend
+        - CrunchTime-dashboard
     validations:
       required: true
+
+  - type: dropdown
+    id: taskType
+    attributes:
+      label: "Task Type"
+      description: "Select the type of work required."
+      options:
+        - New Feature
+        - Backend Development
+        - Backend Skeleton / Structure
+        - API Load Testing
+        - API Performance Optimization
+        - Other Technical Task
+    validations:
+      required: true
+
   - type: textarea
-    id: task_description
+    id: taskDescription
     attributes:
       label: "Task Description"
-      description: "Provide a detailed description of the task or feature request."
+      description: "Describe the task, feature, or technical requirement."
     validations:
       required: true
+
   - type: textarea
-    id: acceptance_criteria
+    id: technicalRequirements
+    attributes:
+      label: "Technical Requirements"
+      description: "Describe the required implementation, modules, APIs, or technical changes."
+
+  - type: textarea
+    id: apiDetails
+    attributes:
+      label: "API Details"
+      description: "For API-related tasks, provide endpoints, HTTP methods, request/response details, and relevant dependencies."
+      placeholder: |
+        Method: GET
+        Endpoint: /api/example
+        Expected response: 200 OK
+
+  - type: textarea
+    id: loadTesting
+    attributes:
+      label: "Load Testing Requirements"
+      description: "For performance tasks, specify the expected load and testing requirements."
+      placeholder: |
+        Concurrent users:
+        Requests per second:
+        Test duration:
+        Expected response time:
+        Error rate target:
+
+  - type: textarea
+    id: acceptanceCriteria
     attributes:
       label: "Acceptance Criteria"
-      description: "List the criteria for completing this task."
+      description: "List the conditions that must be satisfied for the task to be completed."
+    validations:
+      required: true
+
   - type: textarea
-    id: additional_notes
+    id: additionalNotes
     attributes:
       label: "Additional Notes"
-      description: "Add any other relevant information or context."
+      description: "Add relevant documentation, screenshots, diagrams, or other context."

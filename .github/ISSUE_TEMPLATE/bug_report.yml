@@ -1,45 +1,91 @@
-name: 🐞 Bug Report
-description: Report a bug or issue for Top Ads projects
-title: "[Bug] "
-labels: bug
+
+name: 🎨 UI Fix
+description: Report UI issues or request responsive design improvements for Top Ads projects
+title: "[UI FIX] "
+labels:
+  - "UI fix"
 body:
   - type: dropdown
     id: repository
     attributes:
       label: "Select the repository"
-      description: "Choose the repository where the bug occurred."
+      description: "Choose the repository where the UI issue occurred."
       options:
-        - topads-client
-        - topads-backend
-        - topads-dashboard
+        - CrunchTime-client
+        - CrunchTime-backend
+        - CrunchTime-dashboard
     validations:
       required: true
-  - type: textarea
-    id: description
+
+  - type: input
+    id: fixName
     attributes:
-      label: "Bug Description"
-      description: "Provide a clear and concise description of the issue."
+      label: "Fix Name"
+      description: "What is the name of the UI fix?"
+      placeholder: "e.g., Mobile navigation overflow"
     validations:
       required: true
+
   - type: textarea
-    id: steps
+    id: fixDescription
+    attributes:
+      label: "Fix Description"
+      description: "Describe the UI issue or required improvement."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: deviceType
+    attributes:
+      label: "Affected Device"
+      description: "Select the affected device or screen type."
+      multiple: true
+      options:
+        - Mobile
+        - Tablet
+        - Desktop
+        - All Devices
+    validations:
+      required: true
+
+  - type: input
+    id: screenSize
+    attributes:
+      label: "Screen Resolution"
+      description: "Provide the affected screen resolution, if known."
+      placeholder: "e.g., 390x844, 1920x1080"
+
+  - type: input
+    id: browser
+    attributes:
+      label: "Browser"
+      description: "Specify the browser and version."
+      placeholder: "e.g., Chrome, Safari, Firefox"
+
+  - type: textarea
+    id: stepsToReproduce
     attributes:
       label: "Steps to Reproduce"
-      description: "List the steps to reproduce the bug."
+      description: "Provide the steps to reproduce the UI issue."
     validations:
       required: true
+
   - type: textarea
-    id: expected
+    id: expectedOutcome
     attributes:
-      label: "Expected Behavior"
-      description: "What did you expect to happen?"
+      label: "Expected Outcome"
+      description: "Describe the expected UI behavior on mobile and desktop."
+    validations:
+      required: true
+
   - type: textarea
-    id: actual
+    id: actualOutcome
     attributes:
-      label: "Actual Behavior"
-      description: "What actually happened?"
+      label: "Actual Outcome"
+      description: "Describe what currently happens."
+
   - type: textarea
-    id: additional
+    id: additionalContext
     attributes:
       label: "Additional Context"
-      description: "Provide any other context or screenshots (if applicable)."
+      description: "Add screenshots, recordings, or relevant links."

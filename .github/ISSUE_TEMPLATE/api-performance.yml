@@ -1,0 +1,146 @@
+
+name: "⚡ API Performance & Load Testing"
+description: "Request API load testing, performance analysis, or backend optimization for Top Ads projects"
+title: "[API Performance] "
+labels:
+  - performance
+  - backend
+body:
+  - type: dropdown
+    id: repository
+    attributes:
+      label: "Select the repository"
+      description: "Choose the repository where the API is implemented."
+      options:
+        - CrunchTime-client
+        - CrunchTime-backend
+        - CrunchTime-dashboard
+    validations:
+      required: true
+
+  - type: dropdown
+    id: taskType
+    attributes:
+      label: "Performance Task Type"
+      description: "Select the type of performance testing or optimization required."
+      options:
+        - API Load Testing
+        - API Stress Testing
+        - API Performance Analysis
+        - API Response Time Optimization
+        - Backend Scalability Testing
+        - Other Performance Issue
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: "Testing Objective"
+      description: "Describe the purpose of the test or performance improvement."
+      placeholder: "What are we trying to validate or improve?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: apiDetails
+    attributes:
+      label: "API Details"
+      description: "Provide the API endpoints and relevant request details."
+      placeholder: |
+        HTTP Method:
+        Endpoint:
+        Request Payload:
+        Authentication:
+        Expected Response:
+    validations:
+      required: true
+
+  - type: textarea
+    id: testEnvironment
+    attributes:
+      label: "Test Environment"
+      description: "Specify the environment where testing should be performed."
+      placeholder: |
+        Environment: Development / Staging / Production
+        Server / Infrastructure:
+        Database:
+        API Version:
+    validations:
+      required: true
+
+  - type: input
+    id: concurrentUsers
+    attributes:
+      label: "Expected Concurrent Users"
+      description: "Number of users or virtual users to simulate."
+      placeholder: "e.g., 500"
+
+  - type: input
+    id: requestsPerSecond
+    attributes:
+      label: "Target Requests Per Second (RPS)"
+      description: "Expected request throughput."
+      placeholder: "e.g., 100"
+
+  - type: input
+    id: testDuration
+    attributes:
+      label: "Test Duration"
+      description: "How long should the test run?"
+      placeholder: "e.g., 10 minutes"
+
+  - type: textarea
+    id: performanceTargets
+    attributes:
+      label: "Performance Targets"
+      description: "Specify the expected performance thresholds."
+      placeholder: |
+        Average response time:
+        p95 response time:
+        p99 response time:
+        Maximum acceptable error rate:
+        Minimum throughput:
+
+  - type: textarea
+    id: currentPerformance
+    attributes:
+      label: "Current Performance"
+      description: "Provide existing performance measurements or observed problems."
+      placeholder: |
+        Current response time:
+        Current throughput:
+        Observed errors:
+        CPU / Memory usage:
+
+  - type: dropdown
+    id: testingTool
+    attributes:
+      label: "Preferred Testing Tool"
+      description: "Select the tool to be used, if applicable."
+      options:
+        - k6
+        - Apache JMeter
+        - Locust
+        - Postman
+        - Other
+        - Not Specified
+
+  - type: textarea
+    id: acceptanceCriteria
+    attributes:
+      label: "Acceptance Criteria"
+      description: "Define the conditions required to consider the task completed."
+      placeholder: |
+        - Performance targets are achieved.
+        - No unexpected API errors occur.
+        - Test results are documented.
+        - Performance bottlenecks are identified.
+    validations:
+      required: true
+
+  - type: textarea
+    id: additionalContext
+    attributes:
+      label: "Additional Context"
+      description: "Add logs, monitoring screenshots, test scripts, or relevant documentation."
