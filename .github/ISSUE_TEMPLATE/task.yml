@@ -1,0 +1,33 @@
+name: 🚀 Task
+description: Create a task or suggest a new feature  for Top Ads projects
+title: "[Task] "
+labels: enhancement
+body:
+  - type: dropdown
+    id: repository
+    attributes:
+      label: "Select the repository"
+      description: "Choose the repository related to this task."
+      options:
+        - topads-client
+        - topads-backend
+        - topads-dashboard
+    validations:
+      required: true
+  - type: textarea
+    id: task_description
+    attributes:
+      label: "Task Description"
+      description: "Provide a detailed description of the task or feature request."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: "Acceptance Criteria"
+      description: "List the criteria for completing this task."
+  - type: textarea
+    id: additional_notes
+    attributes:
+      label: "Additional Notes"
+      description: "Add any other relevant information or context."

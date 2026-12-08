@@ -1,0 +1,44 @@
+name: 🎨 UI Fix
+description: Task for UI Fixes  for Top Ads projects
+title: "[UI FIX] [FIX_NAME]"
+labels: UI fix
+body:
+  - type: dropdown
+    id: repository
+    attributes:
+      label: "Select the repository"
+      description: "Choose the repository related to this task."
+      options:
+        - topads-client
+        - topads-backend
+        - topads-dashboard
+    validations:
+      required: true
+  - type: input
+    id: fixName
+    attributes:
+      label: Fix Name
+      description: What is the name of the UI fix?
+    validations:
+      required: true
+  - type: textarea
+    id: fixDescription
+    attributes:
+      label: Fix Description
+      description: Please provide a detailed description of the UI fix.
+    validations:
+      required: true
+  - type: textarea
+    id: stepsToReproduce
+    attributes:
+      label: Steps to Reproduce
+      description: Please provide the steps to reproduce the UI issue that this fix addresses.
+    validations:
+      required: true
+  - type: textarea
+    id: expectedOutcome
+    attributes:
+      label: Expected Outcome
+      description: Please describe what the outcome should be after the fix is implemented.
+    validations:
+      required: true

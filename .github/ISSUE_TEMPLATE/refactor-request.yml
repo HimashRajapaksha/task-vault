@@ -1,0 +1,52 @@
+name: 🛠️ Refactor Request
+description: Request a code refactor or improvement for Top Ads projects
+title: "[Refactor] "
+labels: refactor
+body:
+  - type: dropdown
+    id: repository
+    attributes:
+      label: "Select the repository"
+      description: "Choose the repository where the refactor is needed."
+      options:
+        - topads-client
+        - topads-backend
+        - topads-dashboard
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "Refactor Description"
+      description: "Provide a detailed description of the code or feature that needs refactoring."
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: "Rationale for Refactor"
+      description: "Explain why the refactor is needed and what problem it solves."
+    validations:
+      required: true
+  - type: textarea
+    id: goals
+    attributes:
+      label: "Refactor Goals"
+      description: "List the objectives or desired outcomes of the refactor."
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: "Refactor Scope"
+      description: "Specify the scope of the refactor (e.g., specific modules, functions, or components)."
+  - type: textarea
+    id: impact
+    attributes:
+      label: "Impact Assessment"
+      description: "Assess the potential risks or impacts of the refactor on existing functionality."
+  - type: textarea
+    id: additional
+    attributes:
+      label: "Additional Context"
+      description: "Provide any other context, diagrams, or links to relevant documentation (if applicable)."
